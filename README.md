@@ -219,24 +219,26 @@ A real response from the Job Search API:
   "error": null,
   "data": {
     "page": 1,
-    "count": 2,
+    "count": 3,
     "hasMore": true,
+    "scanTruncated": false,
+    "nextCursor": "eyJwIjoyLCJ0IjoiMjAyNi0xMi0wOVQxNToyMjo1MS4wMDBaIiwiaSI6IjBmMWMzMWMyMzIzNzI1MGQ0ODMxIiwiaCI6IjZiNGM1NGE3YmVhZCJ9",
     "jobs": [
       {
-        "id": "b4f50cb0115efeef41cb",
-        "title": "Senior Network and Cloud Engineer",
-        "company": "Acturis",
-        "location": "London, England, United Kingdom",
+        "id": "7b25197310683f1564b9",
+        "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+        "company": "Waymo",
+        "location": "Mountain View, California, United States",
         "locations": [
-          "London, England, United Kingdom"
+          "Mountain View, California, United States"
         ],
-        "country": "GB",
+        "country": "US",
         "remote": false,
-        "workplaceType": "hybrid",
-        "employmentType": "full-time",
-        "postedAt": "2026-10-14T15:37:26.000Z",
-        "url": "https://careers.acturis.com/o/senior-network-and-cloud-engineer",
-        "applyUrl": "https://careers.acturis.com/o/senior-network-and-cloud-engineer/c/new",
+        "workplaceType": null,
+        "employmentType": null,
+        "postedAt": "2026-12-09T19:38:30.000Z",
+        "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+        "applyUrl": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
         "salary": {
           "min": null,
           "max": null,
@@ -245,20 +247,43 @@ A real response from the Job Search API:
         }
       },
       {
-        "id": "43175a4af41a8c5a9a3b",
-        "title": "Senior AI Engineer in Computer Vision",
-        "company": "Faktion BV",
-        "location": "Antwerp, Vlaams Gewest, Belgium",
+        "id": "7c8a8a94c37585f3efb0",
+        "title": "Chip Physical Design Engineer",
+        "company": "Anthropic",
+        "location": "San Francisco, CA",
         "locations": [
-          "Antwerp, Vlaams Gewest, Belgium"
+          "San Francisco, CA",
+          "US"
         ],
-        "country": "BE",
+        "country": "US",
         "remote": false,
-        "workplaceType": "hybrid",
+        "workplaceType": "onsite",
+        "employmentType": null,
+        "postedAt": "2026-12-09T19:35:32.000Z",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506813008",
+        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5506813008",
+        "salary": {
+          "min": null,
+          "max": null,
+          "currency": null,
+          "interval": null
+        }
+      },
+      {
+        "id": "c642ea2c54d8066fc2ea",
+        "title": "Applications Engineer, Sr.",
+        "company": "Bosch Group",
+        "location": "Lincolnshire, IL, United States",
+        "locations": [
+          "Lincolnshire, IL, United States"
+        ],
+        "country": "US",
+        "remote": false,
+        "workplaceType": "onsite",
         "employmentType": "full-time",
-        "postedAt": "2026-08-24T13:17:35.000Z",
-        "url": "https://talent.faktion.com/o/senior-ai-engineer-in-computer-vision",
-        "applyUrl": "https://talent.faktion.com/o/senior-ai-engineer-in-computer-vision/c/new",
+        "postedAt": "2026-12-09T19:03:00.480Z",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166297430",
+        "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000166297430-applications-engineer-sr-?oga=true",
         "salary": {
           "min": null,
           "max": null,
