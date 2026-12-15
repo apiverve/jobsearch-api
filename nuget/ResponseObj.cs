@@ -41,6 +41,12 @@ namespace APIVerve.API.JobSearch
         [JsonProperty("hasMore")]
         public bool? HasMore { get; set; }
 
+        [JsonProperty("scanTruncated")]
+        public bool? ScanTruncated { get; set; }
+
+        [JsonProperty("nextCursor")]
+        public string NextCursor { get; set; }
+
         [JsonProperty("jobs")]
         public Job[] Jobs { get; set; }
     }
