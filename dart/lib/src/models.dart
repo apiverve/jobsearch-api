@@ -59,12 +59,16 @@ class JobsearchData {
   num? page;
   num? count;
   bool? hasMore;
+  bool? scanTruncated;
+  String? nextCursor;
   List<JobsearchDataJobsItem>? jobs;
 
   JobsearchData({
     this.page,
     this.count,
     this.hasMore,
+    this.scanTruncated,
+    this.nextCursor,
     this.jobs,
   });
 
@@ -72,6 +76,8 @@ class JobsearchData {
       page: json['page'],
       count: json['count'],
       hasMore: json['hasMore'],
+      scanTruncated: json['scanTruncated'],
+      nextCursor: json['nextCursor'],
       jobs: (json['jobs'] as List?)?.map((e) => JobsearchDataJobsItem.fromJson(e)).toList(),
     );
 }
@@ -84,8 +90,8 @@ class JobsearchDataJobsItem {
   List<String>? locations;
   String? country;
   bool? remote;
-  String? workplaceType;
-  String? employmentType;
+  dynamic workplaceType;
+  dynamic employmentType;
   String? postedAt;
   String? url;
   String? applyUrl;
