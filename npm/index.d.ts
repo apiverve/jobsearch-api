@@ -25,10 +25,12 @@ declare module '@apiverve/jobsearch' {
 
 
   interface JobSearchData {
-      page:    number | null;
-      count:   number | null;
-      hasMore: boolean | null;
-      jobs:    Job[];
+      page:          number | null;
+      count:         number | null;
+      hasMore:       boolean | null;
+      scanTruncated: boolean | null;
+      nextCursor:    null | string;
+      jobs:          Job[];
   }
   
   interface Job {
